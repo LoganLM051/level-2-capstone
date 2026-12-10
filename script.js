@@ -149,3 +149,29 @@ function showProducts(list){
 }
 
 showProducts(products);
+
+//challenge h - quick action buttons for ai chatbot
+const consolesQuick = document.getElementById("consoles-quick");
+const locationQuick = document.getElementById("location-quick");
+const listQuick = document.getElementById("list-quick");
+
+consolesQuick.addEventListener("click", function(){
+    questionBox.value = "What are your consoles?";
+    askUs();
+});
+
+locationQuick.addEventListener("click", function(){
+    questionBox.value = "What is your location?";
+    askUs();
+});
+
+listQuick.addEventListener("click", function(){
+    questionBox.value = "What playstation consoles do you sell?";
+    askUs();
+});
+
+questionBox.addEventListener("keydown",function(event) {
+    if (event.key === "Enter"){
+        askUs();
+    }
+});
