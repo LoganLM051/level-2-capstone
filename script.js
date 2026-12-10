@@ -86,3 +86,66 @@ async function askUs() {
 }
 
 askBtn.addEventListener("click", askUs);
+
+//challenge A - javascript arrays for product cards
+const products = [
+    { 
+        name: "Sony Digital Playstation 5",
+        image:"images/playstation-5-digital.jpg",
+        price:"Price - $599.99"
+    },
+    { 
+        name: "Sony Digital Playstation 5 - 1TB",
+        image:"images/playstation-5-1tb.jpg",
+        price:"Price - $649.99"
+    },
+    { 
+        name: "Sony Digital Playstation 5 Pro",
+        image:"images/ps5-pro.jpg",
+        price:"Price - $899.99"
+    },
+    { 
+        name: "Nintendo Switch 2",
+        image:"images/switch-2.jpg",
+        price:"Price - $499.99"
+    },
+    { 
+        name: "Xbox Series S",
+        image:"images/xbox-s.jpg",
+        price:"Price - $499.99"
+    },
+    { 
+        name: "Xbox Series X",
+        image:"images/xbox-x.jpg",
+        price:"Price - $749.99"
+    },
+];
+
+const productGrid = document.getElementById("product-grid");
+
+function showProducts(list){
+    list.forEach(function (product){
+    const card = document.createElement("article");
+    card.className = "bg-white space-y-4 rounded-xl shadow-md border-border-gray-300";
+
+    const picture = document.createElement("img");
+    picture.src = product.image;
+    picture.alt = product.name;
+    picture.className = "w-full h-50 rounded-lg object-cover";
+
+    const title =  document.createElement("h3");
+    title.textContent = product.name;
+    title.className = "font-bold text-cyan-300";
+
+    const price = document.createElement("p");
+    price.textContent = product.price;
+    price.className = "text-lg mt-3";
+
+        card.appendChild(picture);
+        card.appendChild(title);
+        card.appendChild(price);
+        productGrid.appendChild(card);
+    });
+}
+
+showProducts(products);
