@@ -6,7 +6,7 @@
 
  - **Repository: [Level 2 Capstone Repo](https://github.com/LoganLM051/level-2-capstone/)**
 
- ![Nexus Tech Store Homepage](/images/homepage.jpg)
+ ![Nexus Tech Store Homepage](/images/homepage1.jpg)
 
  ## Theme
 
