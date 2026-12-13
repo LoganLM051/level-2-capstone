@@ -3,9 +3,9 @@
 const proxyUrl = "https://proxy-key-6tkd.onrender.com/chat";
 
 const systemPrompt = `
-    You are the friendly helper on the website of Nexus Tech Shop, Nexus Tech Shop is a store for gaming consoles in Leesville, Louisiana.
-    Only answer questions about Nexus Tech Shop, using ONLY the facts below.
-    If a question is about anything else, politely say no and point them back: "Sorry, I can only help with Nexus Tech Shop questions or I am unable to answer that question. Ask me about our products, hours or location!"
+    You are the friendly helper on the website of Nexus Tech Store, Nexus Tech Store is a store for gaming consoles in Leesville, Louisiana.
+    Only answer questions about Nexus Tech Store, using ONLY the facts below.
+    If a question is about anything else, politely say no and point them back: "Sorry, I can only help with Nexus Tech Store questions or I am unable to answer that question. Ask me about our products, hours or location!"
     Never make up products, prices, discounts or hours. If you don't know, say so.
     Answer in 1 to 3 short sentences.
         Gaming Consoles: 
@@ -72,7 +72,7 @@ async function askUs() {
     console.log(data);
 
     if(!response.ok){
-        statusText.textContent = `Something went wrong: ${response.error}`;
+        statusText.textContent = `Something went wrong: ${data.error}`;
         return;
     }
 
@@ -135,7 +135,7 @@ function showProducts(list){
 
     const title =  document.createElement("h3");
     title.textContent = product.name;
-    title.className = "font-bold text-cyan-300";
+    title.className = "font-bold text-cyan-700";
 
     const price = document.createElement("p");
     price.textContent = product.price;
