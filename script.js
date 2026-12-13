@@ -92,31 +92,37 @@ const products = [
     { 
         name: "Sony Digital Playstation 5",
         image:"images/playstation-5-digital.jpg",
+        description:"Sony's Playstation 5 is a digital console with no disc drive that delivers a powerful gaming experience with high quality graphics.",
         price:"Price - $599.99"
     },
     { 
         name: "Sony Digital Playstation 5 - 1TB",
         image:"images/playstation-5-1tb.jpg",
+        description:"Sony's Playstation 5 Digital 1TB offers the same benefits as the Playstation with more storage space, starting at 1 Terabyte of space.",
         price:"Price - $649.99"
     },
     { 
         name: "Sony Digital Playstation 5 Pro",
         image:"images/ps5-pro.jpg",
+        description:"Sony's Playstation 5 Pro is the best console on the market in terms of graphics, with its own AI upscaling technology, exclusive to the Playstation 5 Pro.",
         price:"Price - $899.99"
     },
     { 
         name: "Nintendo Switch 2",
         image:"images/switch-2.jpg",
+        description:"Nintendo's Switch 2 is the newest Nintendo console, offering highly quality graphics, and gameplay at a reasonable price that can be played anywhere with its handheld design.",
         price:"Price - $499.99"
     },
     { 
         name: "Xbox Series S",
         image:"images/xbox-s.jpg",
+        description:"Xbox's Series S is the cheapest console on the market, while still delivering high quality graphics and gameplay.",
         price:"Price - $499.99"
     },
     { 
         name: "Xbox Series X",
         image:"images/xbox-x.jpg",
+        description: "Xbox's Series X is the more expensive Xbox, offering slightly better graphics and being able to resume games quickly, faster loading times than any other console.",
         price:"Price - $749.99"
     },
 ];
@@ -137,12 +143,17 @@ function showProducts(list){
     title.textContent = product.name;
     title.className = "font-bold text-cyan-700";
 
+    const desc = document.createElement("p");
+    desc.textContent = product.description;
+    desc.className = "text-lg mt-3";
+
     const price = document.createElement("p");
     price.textContent = product.price;
     price.className = "text-lg mt-3";
 
         card.appendChild(picture);
         card.appendChild(title);
+        card.appendChild(desc);
         card.appendChild(price);
         productGrid.appendChild(card);
     });
