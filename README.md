@@ -4,7 +4,7 @@
 
  - **Live Site: [Level 2 Capstone](https://loganlm051.github.io/level-2-capstone/)**
 
- - **Repository: [Level 2 Capstone Repo](https://github.com/LoganLM051/level-2-practice/)**
+ - **Repository: [Level 2 Capstone Repo](https://github.com/LoganLM051/level-2-capstone/)**
 
  ![Nexus Tech Store Homepage](/images/homepage.jpg)
 
